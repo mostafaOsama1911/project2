@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe SASA 💕😎 </title>
+    <style>
+        /* خلفية الصفحة */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Gradient من أسود إلى رمادي */
+            background: linear-gradient(135deg, #000000, #555555);
+            color: #fff; /* النصوص تظهر على الخلفية الداكنة */
+        }
+
+        /* الهيدر */
+        header {
+            text-align: center;
+            padding: 50px 20px 30px 20px;
+            color: #fff; /* نص الهيدر أبيض */
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            background: rgba(0,0,0,0.5); /* صندوق نصف شفاف على الهيدر */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        /* قسم المعرض */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px 20px;
+        }
+
+        .card {
+            text-align: center;
+            overflow: hidden;
+            cursor: pointer;
+            border-radius: 12px;
+            background-color: #222; /* خلفية رمادية داكنة لكل كارد */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            margin: 15px 0 10px 0;
+            color: #fff; /* نص الكارد أبيض */
+        }
+
+        .card p {
+            padding: 0 15px 20px 15px;
+            color: #ccc; /* نصوص ثانوية رمادي فاتح */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Cafe SASA 😎💕 </h1>
+        <p>Mostafa Osama❤️ <span id="Mostafa Osama"></span></p>
+    </header>
+
+    <section class="gallery">
+        <div class="card">
+            <img src="images/3.jpg">
+        </div>
+        <div class="card">
+            <img src="images/2.png">
+        </div>
+        <div class="card">
+            <img src="images/4.jpg">
+        </div>
+        <div class="card">
+            <img src="images/6.jpg">
+        </div>
+         <div class="card">
+            <img src="images/hero.jpeg">
+        </div>
+        <div class="card">
+            <img src="images/artur-opala-qw3DB3TAnY0-unsplash.jpg">
+        </div>
+        <div class="card">
+            <img src="images/blake-wisz-rgXe89mzLC8-unsplash.jpg">
+        </div>
+        <div class="card">
+            <img src="images/domagoj-horak-NrhIumMVTxc-unsplash.jpg">
+        </div>
+         <div class="card">
+            <img src="images/hamza-nouasria-Mbt9yNz6Amw-unsplash.jpg">
+        </div>
+        <div class="card">
+            <img src="images/hannah-reid-LPDn9x-F6GM-unsplash.jpg">
+        </div>
+        <div class="card">
+            <img src="images/jakub-zerdzicki-o0oqzoWWRXc-unsplash.jpg">
+        </div>
+         <div class="card">
+            <img src="images/jhunelle-francis-sardido-Shd1yGLVfiU-unsplash.jpg">
+        </div>
+         <div class="card">
+            <img src="images/joe-hepburn-EcWFOYOpkpY-unsplash.jpg">
+        </div>
+        <div class="card">
+            <img src="images/joe-hepburn-FvFjKJ-t1C0-unsplash.jpg">
+        </div>
+        <div class="card">
+            <img src="images/lawless-capture-xm_CzxGUAB8-unsplash.jpg">
+        </div>
+        <div class="card">
+            <img src="images/mark-daynes-gzcoF6TNrkg-unsplash.jpg">
+        </div>
+         <div class="card">
+            <img src="images/nick-harsell-Sy8PzRyx8JE-unsplash.jpg">
+        </div>
+         <div class="card">
+            <img src="images/sebastian-banasiewcz-d2qpDMkuJYc-unsplash.jpg">
+        </div>
+        <div class="card">
+            <img src="images/wkndr-ONn8_3hFII8-unsplash.jpg">
+        </div>
+    </section>
+
+    <script src="home.js"></script>
+</body>
+</html>

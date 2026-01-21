@@ -1,0 +1,69 @@
+{
+	"info": {
+		"_postman_id": "4fdde05c-fa96-43c4-b336-6ace86b0500d",
+		"name": "signup",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50348326",
+		"_collection_link": "https://mostafaalkarh-3781431.postman.co/workspace/mostafa-alkarh's-Workspace~e09e786e-a0c6-4060-840a-06afdf29d83f/collection/50348326-4fdde05c-fa96-43c4-b336-6ace86b0500d?action=share&source=collection_link&creator=50348326"
+	},
+	"item": [
+		{
+			"name": "signup",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \r\n    \"email\":\"mostafa@gmail.com\",\r\n    \"password\":192006\r\n\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \r\n    \"email\":\"mostafa@gmail.com\",\r\n    \"password\":192006\r\n    \r\n\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
